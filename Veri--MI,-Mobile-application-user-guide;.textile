@@ -13,7 +13,15 @@ ii) Home page Veri-MI:
                      6)About
  
  1)Pre inspection
-      
+    In Pre inspection tab comes the Attribute Page,where in the Verifier will enter the following details inspecting the farm.
+   *MIMS Number
+   *Area of Fileds
+   *Soil pH
+   *Crop
+   *soil type
+   *No.of Main line pipes
+   *no.of sub line pipes
+  
 
 
 
