@@ -1,4 +1,0 @@
- ******Content *********
-Part 1: Downloading the app
-Part 2: Signing in
-part 3: Familiarizing yourself with the interface
